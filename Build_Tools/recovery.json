@@ -1,0 +1,9 @@
+{
+  "repo_url": "https://github.com/Frommer-droid/Select-to-copy-recovery.git",
+  "build_command": ".\\.venv\\Scripts\\python.exe -m PyInstaller .\\Build_Tools\\Select-to-Copy.spec --noconfirm --distpath .\\Build_Tools\\dist --workpath .\\Build_Tools\\build; .\\.venv\\Scripts\\python.exe .\\Build_Tools\\post_build.py",
+  "app_dir": "Select-to-Copy",
+  "exe": "Select-to-Copy.exe",
+  "requirements": [
+    "requirements.txt"
+  ]
+}
